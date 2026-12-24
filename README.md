@@ -91,7 +91,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Authzed Agentic Access](https://apis.io/agentic-access/authzed/authzed-agentic-access/)
 
-#### JSON Schema (16)
+#### JSON Schema (40)
 
 The data models the API reads and writes.
 
@@ -111,6 +111,16 @@ The data models the API reads and writes.
 - [WriteSchemaRequest](https://apis.io/schemas/authzed/WriteSchemaRequest/)
 - [WriteSchemaResponse](https://apis.io/schemas/authzed/WriteSchemaResponse/)
 - [ZedToken](https://apis.io/schemas/authzed/ZedToken/)
+- [BulkExportRelationshipsRequest](https://apis.io/schemas/authzed/authzed-bulk-export-relationships-request/)
+- [BulkExportRelationshipsResponse](https://apis.io/schemas/authzed/authzed-bulk-export-relationships-response/)
+- [BulkImportRelationshipsRequest](https://apis.io/schemas/authzed/authzed-bulk-import-relationships-request/)
+- [CheckPermissionRequest](https://apis.io/schemas/authzed/authzed-check-permission-request/)
+- [CheckPermissionResponse](https://apis.io/schemas/authzed/authzed-check-permission-response/)
+- [ComputablePermissionsRequest](https://apis.io/schemas/authzed/authzed-computable-permissions-request/)
+- [DeleteRelationshipsRequest](https://apis.io/schemas/authzed/authzed-delete-relationships-request/)
+- [ExperimentalComputablePermissionsRequest](https://apis.io/schemas/authzed/authzed-experimental-computable-permissions-request/)
+- [ExperimentalReflectSchemaResponse](https://apis.io/schemas/authzed/authzed-experimental-reflect-schema-response/)
+- …and 15 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -144,11 +154,22 @@ Postman and Open Collection request collections.
 - [Authzed SpiceDB Permissions Experimental Schema API](https://apis.io/collections/authzed/open-authzed-schema-api/)
 - [Authzed SpiceDB Permissions Experimental Watch API](https://apis.io/collections/authzed/open-authzed-watch-api/)
 
-#### Governance rules (1)
+#### Overlays (5)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Authzed Experimental Api Phrasing Overlay](https://apis.io/overlays/authzed/authzed-experimental-api-phrasing-overlay/)
+- [Authzed Permissions Api Phrasing Overlay](https://apis.io/overlays/authzed/authzed-permissions-api-phrasing-overlay/)
+- [Authzed Relationships Api Phrasing Overlay](https://apis.io/overlays/authzed/authzed-relationships-api-phrasing-overlay/)
+- [Authzed Schema Api Phrasing Overlay](https://apis.io/overlays/authzed/authzed-schema-api-phrasing-overlay/)
+- [Authzed Watch Api Phrasing Overlay](https://apis.io/overlays/authzed/authzed-watch-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Authzed — jsonschema rules](https://apis.io/rules/authzed/authzed-jsonschema-spectral-rules/)
+- [Authzed API Rules](https://apis.io/rules/authzed/authzed-rules/)
 
 #### Security (3)
 
@@ -183,23 +204,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://authzed.com)
 - [Documentation](https://authzed.com/docs)
 - [Pricing](https://authzed.com/pricing)
+- [Support](https://support.authzed.com/api/auth/signin)
 - [Blog](https://authzed.com/blog)
+- [Compliance](https://security.authzed.com/)
+- [Privacy policy](https://authzed.com/privacy-policy)
 - [Status](https://status.authzed.com/)
 
 ## API Evangelist rating
 
-**Kin Score 40.9** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 45.4** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 51.4 |
+| Discoverability | 73.2 |
+| Contract quality | 55.9 |
 | Contract governance | 9.8 |
-| Operational transparency | 44.7 |
+| Operational transparency | 45.2 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 26.3 |
+| Access clarity | 46.8 |
 
-**Agent readiness 19.6** — agent-aware
+**Agent readiness 28.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -207,7 +231,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | — |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
@@ -215,17 +239,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
-| Protected Resource Metadata | — |
+| Protected Resource Metadata | verified |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 21.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/authzed/](https://apis.io/providers/authzed/).
 
